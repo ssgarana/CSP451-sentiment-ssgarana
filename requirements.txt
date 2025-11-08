@@ -1,0 +1,4 @@
+flask
+requests
+azure-cosmos
+python-dotenv
